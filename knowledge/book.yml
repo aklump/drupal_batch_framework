@@ -1,1 +1,15 @@
-title: Book
+title: 'Drupal Batch Framework'
+uuid: ce466141-e0c3-4754-93a2-7884818c3b57
+chapters:
+  -
+    id: general
+    title: General
+    pages:
+      - changelog
+      - readme
+  -
+    id: cron
+    title: Cron
+    pages:
+      - cron_jobs
+      - queue_cron_jobs

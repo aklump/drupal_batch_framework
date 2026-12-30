@@ -2,7 +2,7 @@
   format: markdown
   output: ../
   special:
-    - copy images
+    - 'copy images'
   pages:
     - '**/README.md'
     - '**/CHANGELOG.md'

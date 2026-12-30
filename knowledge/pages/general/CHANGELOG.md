@@ -12,7 +12,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-- None
+### Added
+
+- Support for `psr/log` 2 and 3, so the package can be installed with Drupal 10.
 
 ## [0.0.33] - 2024-03-21
 
